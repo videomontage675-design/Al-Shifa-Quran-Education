@@ -1,0 +1,13 @@
+[
+  {
+    "id": "example-1",
+    "name": "(اسم الخاتم/ة — يُستبدل)",
+    "year": 2026,
+    "branch": "bani-jaafar",
+    "teacher": "(اسم المعلّم/ة)",
+    "surah": "(آخر ما قرأ)",
+    "audio": "",
+    "consent": false,
+    "note": "مثال placeholder — يُستبدل ببيانات حقيقية بعد إذن الأهالي"
+  }
+]
