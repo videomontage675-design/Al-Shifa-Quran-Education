@@ -114,7 +114,7 @@
 **الصيغة الصحيحة للرابط:** تُبنى الروابط من `id` في ملفات `*.links.json`. حقل `url` المخزّن هناك لا يعمل، لأنه ينقصه `https://` فتردّ weserv بخطأ (اختُبر في 2026-11-29). الصيغة المعتمدة:
 
 ```
-https://images.weserv.nl/?url=https://lh3.googleusercontent.com/d/<ID>%3Dw2000&w=<W>&h=<H>&fit=cover&q=78&output=webp&we
+https://images.weserv.nl/?url=https://lh3.googleusercontent.com/d/<ID>%3Dw2000&w=<W>&h=<H>&fit=cover&q=62&output=webp&we
 ```
 
 - اللاحقة `=w2000` تطلب من Google الأصلَ بجودة كاملة، وتحوّل HEIC إلى JPEG، فتعمل صورة حقيبة الكسوة.

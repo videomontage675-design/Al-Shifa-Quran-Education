@@ -1,0 +1,11 @@
+{
+  "name": "markaz-alshifa-website",
+  "private": true,
+  "type": "module",
+  "description": "موقع مركز الشفاء لتعليم القرآن الكريم وعلومه — جبل حبشي، تعز",
+  "scripts": {
+    "build": "node src/build.js",
+    "serve": "node src/build.js && node src/serve.js"
+  },
+  "engines": { "node": ">=20" }
+}

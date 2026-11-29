@@ -1,0 +1,221 @@
+/* مركز الشفاء — «هامش المصحف». القيم من DESIGN.md. */
+
+/* ---- الخطوط (مجزّأة، مستضافة ذاتيًّا) ---- */
+@font-face { font-family: "Naskh"; src: url("assets/fonts/naskh-ar.woff2") format("woff2"); font-weight: 400 600; font-display: swap; unicode-range: U+0600-06FF, U+200C-200F, U+0020-0021, U+00A0, U+FD3E-FD3F; }
+@font-face { font-family: "Naskh"; src: url("assets/fonts/naskh-latin.woff2") format("woff2"); font-weight: 400 600; font-display: swap; unicode-range: U+0025, U+0028-0029, U+002E-003A, U+00AB, U+00BB, U+2013-2014, U+2026; }
+@font-face { font-family: "Kufi"; src: url("assets/fonts/kufi.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0600-06FF, U+200C-200F, U+0020-0021, U+00A0; }
+@font-face { font-family: "Kufi"; src: url("assets/fonts/kufi-latin.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0025, U+0028-0029, U+002E-003A, U+00AB, U+00BB, U+2013-2014, U+2026; }
+@font-face { font-family: "Ayah"; src: url("assets/fonts/amiri-quran-ayah.woff2") format("woff2"); font-display: swap; }
+
+/* ---- الرموز ---- */
+:root {
+  --paper: #F3EEE2;
+  --vellum: #FAF7EF;
+  --ink: #2B231C;
+  --ink-brown: #5A4A3B;
+  --logo-brown: #6E5E4F;
+  --gold: #CBB477;
+  --gold-text: #7A6630;
+  --on-ink-muted: #B9AE9C;
+
+  --body: "Naskh", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif;
+  --display: "Kufi", "Naskh", "Segoe UI", Tahoma, sans-serif;
+
+  --s-1: 8px; --s-2: 16px; --s-3: 24px; --s-4: 32px; --s-6: 48px; --s-8: 64px; --s-12: 96px; --s-16: 128px;
+  --measure: 36rem;
+  --margin-col: 7rem;
+  --gutter: var(--s-3);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.125rem;          /* 18px */
+  line-height: 1.9;
+}
+img, svg { display: block; max-width: 100%; }
+h1, h2, h3 { font-family: var(--display); font-weight: 500; text-wrap: balance; margin: 0; }
+p { margin: 0 0 var(--s-2); text-wrap: pretty; }
+a { color: var(--ink-brown); text-decoration-thickness: 1px; text-underline-offset: 5px; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--ink-brown); outline-offset: 3px; }
+
+/* ---- الترويسة ---- */
+.masthead {
+  display: flex; align-items: center; gap: var(--s-2);
+  max-inline-size: calc(var(--measure) + 4rem + var(--margin-col) + var(--s-6));
+  margin-inline: auto;
+  padding: var(--s-3) var(--gutter) 0;
+}
+.masthead__logo { inline-size: 56px; block-size: 56px; }
+.masthead__name { margin: 0; font-family: var(--display); font-size: 1.25rem; line-height: 1.4; }
+.masthead__name span { display: block; font-family: var(--body); font-size: 0.9375rem; color: var(--logo-brown); }
+
+/* ---- الافتتاح ---- */
+.opening {
+  position: relative;
+  max-inline-size: calc(var(--measure) + 4rem + var(--margin-col) + var(--s-6));
+  margin-inline: auto;
+  padding: var(--s-12) var(--gutter) var(--s-8);
+  overflow: hidden;
+}
+.opening h1 {
+  position: relative;
+  font-size: clamp(2.125rem, 1.2rem + 4.2vw, 3.5rem);
+  line-height: 1.4;
+  max-inline-size: 13em;
+}
+.opening .lead { position: relative; max-inline-size: 30rem; margin-block-start: var(--s-4); }
+.opening__star {
+  position: absolute;
+  inset-inline-end: -4rem; inset-block-start: var(--s-6);
+  inline-size: min(62vw, 22rem);
+  fill: none; stroke: var(--gold); stroke-width: 1.1;
+  opacity: 0.55;
+}
+@media (min-width: 760px) {
+  /* النجمة في جهة الهامش، والعنوان لا يصلها */
+  .opening h1, .opening .lead { max-inline-size: min(13em, calc(100% - 17rem)); }
+  .opening .lead { max-inline-size: min(30rem, calc(100% - 17rem)); }
+  .opening__star { opacity: 1; inset-inline-end: var(--gutter); inset-block-start: var(--s-12); inline-size: 15rem; }
+}
+.lead { font-size: 1.25rem; line-height: 1.8; }
+
+/* ---- الأقسام: المتن والهامش ---- */
+.sec {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-inline-size: calc(var(--measure) + 4rem + var(--margin-col) + var(--s-6));
+  margin-inline: auto;
+  padding: var(--s-8) var(--gutter);
+}
+.sec__body > p, .sec__body > h2, .sec__body > dl { max-inline-size: var(--measure); }
+.sec h2 { font-size: clamp(1.75rem, 1.3rem + 2vw, 2.5rem); line-height: 1.4; margin-block-end: var(--s-3); }
+
+.marker {
+  display: flex; align-items: center; gap: var(--s-1);
+  margin: 0 0 var(--s-2);
+  font-size: 0.9375rem; line-height: 1;
+  color: var(--gold-text);
+}
+.marker__star { inline-size: 14px; block-size: 14px; fill: var(--gold); flex: none; }
+
+@media (min-width: 760px) {
+  .sec { grid-template-columns: minmax(0, 1fr) var(--margin-col); column-gap: var(--s-6); padding-block: var(--s-12); }
+  .photo--tall { max-inline-size: 26rem; }
+  .sec > .sec__body { grid-column: 1; grid-row: 1; }
+  .sec > .marker {
+    grid-column: 2; grid-row: 1; align-self: start;
+    flex-direction: column; align-items: center; gap: var(--s-2);
+    margin-block-start: 0.6rem;
+    font-size: 1.0625rem;
+  }
+  .marker__star { inline-size: 22px; block-size: 22px; }
+}
+
+/* ---- المقطع الداكن: السلسلة ---- */
+.sec--ink {
+  color: var(--paper);
+  /* خلفية تمتدّ بعرض الشاشة مع بقاء المحتوى في عموده */
+  border-image: linear-gradient(var(--ink) 0 0) fill 0 / / 0 100vw;
+}
+.sec--ink .marker { color: var(--gold); }
+.sec--ink a { color: var(--gold); }
+.sec--ink :focus-visible { outline-color: var(--gold); }
+.sec--ink .photo img { background: #3A3027; }
+.sec--ink .photo figcaption { color: var(--on-ink-muted); }
+
+.ayah { margin: var(--s-4) 0 var(--s-6); text-align: center; max-inline-size: var(--measure); }
+.ayah p { margin: 0; font-family: "Ayah", var(--body); font-size: clamp(2rem, 1.4rem + 2.6vw, 2.75rem); line-height: 2.1; }
+.ayah cite { display: block; margin-block-start: var(--s-1); font-style: normal; font-size: 0.9375rem; color: var(--gold); }
+
+.chain {
+  list-style: none; margin: 0 0 var(--s-4); padding: 0;
+  /* عشر نجوم في كل سطر: 40 = أربعة أسطر كاملة، والسلسلة تطول سطرًا بسطر */
+  display: grid; grid-template-columns: repeat(10, 22px); justify-content: space-between; row-gap: 12px;
+  max-inline-size: 26rem;
+}
+.chain__star svg {
+  inline-size: 22px; block-size: 22px;
+  fill: transparent; stroke: var(--gold); stroke-width: 5;
+}
+.chain__star.is-new svg { fill: var(--gold); transition: fill 0.35s ease calc(var(--i, 0) * 45ms); }
+.chain.is-waiting .is-new svg { fill: transparent; }
+
+/* ---- الصور ---- */
+.photo { margin: var(--s-4) 0 0; }
+.photo img {
+  inline-size: 100%; block-size: auto;
+  aspect-ratio: var(--ratio);
+  object-fit: cover;
+  background: var(--vellum);
+}
+.photo figcaption { margin-block-start: var(--s-1); font-size: 0.9375rem; line-height: 1.7; color: var(--logo-brown); max-inline-size: var(--measure); }
+.pair { display: grid; grid-template-columns: 1fr 2fr; gap: 12px; align-items: start; }
+.pair .photo { margin-block-start: var(--s-4); }
+
+.branches { font-weight: 600; }
+
+/* ---- الصوت والفيديو (يُحمَّل عند النقر) ---- */
+.audio { margin: var(--s-4) 0 0; max-inline-size: var(--measure); }
+.audio figcaption { font-weight: 600; margin-block-end: var(--s-1); }
+.audio audio { inline-size: 100%; }
+
+.video { position: relative; display: block; margin-block-start: var(--s-4); max-inline-size: var(--measure); color: var(--paper); text-decoration: none; }
+.video img { inline-size: 100%; block-size: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--ink); }
+.video__label {
+  position: absolute; inset-inline-start: 0; inset-block-end: 0;
+  display: inline-flex; align-items: center; gap: var(--s-1);
+  padding: var(--s-1) var(--s-2);
+  background: var(--ink); font-size: 1rem; line-height: 1.6;
+}
+.video__label svg { inline-size: 20px; block-size: 20px; fill: var(--gold); }
+.video:hover .video__label { background: var(--ink-brown); color: var(--paper); }
+.video__frame { display: block; inline-size: 100%; max-inline-size: var(--measure); aspect-ratio: 16 / 9; border: 0; margin-block-start: var(--s-4); }
+
+/* ---- البرامج ---- */
+.programs { margin: var(--s-4) 0 0; }
+.programs > div { padding-block: var(--s-2); border-block-start: 1px solid var(--gold); }
+.programs > div:last-child { border-block-end: 1px solid var(--gold); }
+.programs dt { font-weight: 600; }
+.programs dd { margin: 0; color: var(--logo-brown); }
+@media (min-width: 760px) {
+  .programs > div { display: grid; grid-template-columns: 13rem 1fr; column-gap: var(--s-3); }
+}
+
+/* ---- الشراكة ---- */
+.partner { display: grid; gap: var(--s-4); margin-block-start: var(--s-4); max-inline-size: calc(var(--measure) + 4rem); }
+.partner h3 { font-size: 1.375rem; margin-block-end: var(--s-1); }
+.partner h3 + ul + h3 { margin-block-start: var(--s-3); }
+.partner ul { list-style: none; margin: 0; padding: 0; }
+.partner li { position: relative; padding-inline-start: 22px; }
+.partner li::before {
+  content: ""; position: absolute; inset-inline-start: 0; inset-block-start: 0.8em;
+  inline-size: 9px; block-size: 9px; background: var(--gold); transform: rotate(45deg);
+}
+.partner .photo { margin: 0; max-inline-size: 16rem; }
+@media (min-width: 760px) { .partner { grid-template-columns: 1fr 14rem; align-items: start; } }
+.note {
+  margin-block-start: var(--s-4); max-inline-size: var(--measure);
+  padding-inline-start: var(--s-2); border-inline-start: 2px solid var(--gold);
+  font-size: 1rem; color: var(--logo-brown);
+}
+
+/* ---- التذييل ---- */
+.colophon {
+  max-inline-size: calc(var(--measure) + 4rem + var(--margin-col) + var(--s-6));
+  margin-inline: auto;
+  padding: var(--s-6) var(--gutter) var(--s-8);
+  border-block-start: 1px solid var(--gold);
+  font-size: 1rem; color: var(--logo-brown);
+}
+.colophon p { margin: 0 0 var(--s-1); }
+.colophon__name { font-family: var(--display); font-size: 1.25rem; color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
