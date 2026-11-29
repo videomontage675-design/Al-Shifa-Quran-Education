@@ -1,6 +1,6 @@
 // بناء الموقع: يقرأ data/ وفهرس الصور، ويُخرج HTML ثابتًا في dist/.
 // بلا مكتبات خارجية عمدًا: لا تثبيت، ولا شيء ينكسر على اتصال ضعيف.
-import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, existsSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { renderHome } from './templates/home.js';
@@ -16,6 +16,7 @@ const data = {
   furuu: readJSON('data/furuu.json'),
   anshita: readJSON('data/anshita.json'),
   hafalat: readJSON('data/hafalat.json'),
+  injazat: readJSON('data/injazat.json'),
   home: readJSON('data/home.json'),
 };
 
@@ -44,18 +45,31 @@ data.image = (id) => {
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 
-const css = readFileSync(join(root, 'src/styles.css'), 'utf8');
-const js = readFileSync(join(root, 'src/chain.js'), 'utf8');
+const css = readFileSync(join(root, 'src/patterns.css'), 'utf8') + readFileSync(join(root, 'src/styles.css'), 'utf8');
+const js = readFileSync(join(root, 'src/main.js'), 'utf8');
+
+// أيقونات Lucide (ISC) من src/icons: نأخذ محتوى الرسم فقط، والقالب يضع الإطار الموحّد.
+const icons = Object.fromEntries(
+  readdirSync(join(root, 'src/icons'))
+    .filter((f) => f.endsWith('.svg'))
+    .map((f) => [
+      f.replace(/\.svg$/, ''),
+      readFileSync(join(root, 'src/icons', f), 'utf8').replace(/<!--[\s\S]*?-->/g, '').replace(/^[\s\S]*?<svg[^>]*>|<\/svg>\s*$/g, '').trim(),
+    ]),
+);
 // نجمة الشعار من ملفاتها في assets/motifs (مصدر واحد للشكل)
 const paths = (f) => readFileSync(join(root, 'assets/motifs', f), 'utf8').match(/<path[^>]*\/>/g).join('');
 const motifs = { star: paths('star.svg'), mark: paths('star-mark.svg') };
-writeFileSync(join(out, 'index.html'), renderHome(data, { css, js, motifs }));
+writeFileSync(join(out, 'index.html'), renderHome(data, { css, js, motifs, icons }));
 
 // الأصول التي تحتاجها الصفحات فقط (لا الأصل الثقيل logo.png)
 cpSync(join(root, 'src/assets/fonts'), join(out, 'assets/fonts'), { recursive: true });
 mkdirSync(join(out, 'assets/logo'), { recursive: true });
 for (const f of ['logo-96.webp', 'logo-192.webp', 'logo-384.webp', 'favicon-32.png', 'apple-touch-icon.png']) {
   cpSync(join(root, 'assets/logo', f), join(out, 'assets/logo', f));
+}
+for (const dir of ['assets/video']) {
+  if (existsSync(join(root, dir))) cpSync(join(root, dir), join(out, dir), { recursive: true });
 }
 if (existsSync(join(root, 'assets/audio'))) {
   cpSync(join(root, 'assets/audio'), join(out, 'assets/audio'), { recursive: true });
