@@ -197,7 +197,7 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
       <p class="hero__badge">${icon('map-pin')}${fill(h.badge)}</p>
       <p class="hero__ayah" lang="ar">﴿${t(h.ayah.text)}﴾<span>${t(h.ayah.ref)}</span></p>
       <h1 id="h-hero">${t(h.heading)}</h1>
-      <p class="hero__lead">${t(h.lead)}</p>
+      <p class="hero__lead">${fill(h.lead)}</p>
       <div class="hero__actions">
         <a class="btn btn--gold btn--lg" href="${esc(h.primary.href)}">${icon('volume-2')}${t(h.primary.label)}</a>
         <a class="btn btn--ghost btn--lg" href="${esc(h.secondary.href)}">${t(h.secondary.label)}</a>
