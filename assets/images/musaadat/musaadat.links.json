@@ -1,0 +1,73 @@
+{
+ "folder": "musaadat",
+ "count": 13,
+ "cdn": "images.weserv.nl (مصدر: Google Drive) — WebP + تحكّم في المقاس والنسبة والجودة",
+ "howto": "غيّر w للعرض؛ أضف &h=<ارتفاع>&fit=cover للقصّ إلى نسبة محددة؛ q للجودة. &we = بلا تكبير.",
+ "images": [
+  {
+   "file": "IMG-20260511-WA0037.jpg",
+   "id": "1IcPBuWiMD1TsD9rLETbc3wrEM0zWqxan",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1IcPBuWiMD1TsD9rLETbc3wrEM0zWqxan&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "IMG-20260511-WA0036.jpg",
+   "id": "1D4L6liW-WK-5_NQTdX509mmUnEr1sf7W",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1D4L6liW-WK-5_NQTdX509mmUnEr1sf7W&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "VID_20260515_031205_630(3).jpg",
+   "id": "1CEkxpd-6UDTk7m8z6-N0sSIwv1LRVqcp",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1CEkxpd-6UDTk7m8z6-N0sSIwv1LRVqcp&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "VID_20260515_031205_630(1).jpg",
+   "id": "1ANVfalXcVk1jmMd5GX4kZsnsqFVuNr6P",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1ANVfalXcVk1jmMd5GX4kZsnsqFVuNr6P&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "VID_20260515_031205_630(2).jpg",
+   "id": "1429p7g_MnoKrL5jr2pyeIv_vJv2aW0L2",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1429p7g_MnoKrL5jr2pyeIv_vJv2aW0L2&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "VID_20260515_031205_630.jpg",
+   "id": "1QdRFeIFNuim_gu5gvLACNslbrCxbePtm",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1QdRFeIFNuim_gu5gvLACNslbrCxbePtm&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "1000155744.jpg",
+   "id": "1Q1T-xbkwzLj4LbhK_gwWLkvGf-kOHES-",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1Q1T-xbkwzLj4LbhK_gwWLkvGf-kOHES-&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "DSC_0437~2.JPG",
+   "id": "1KaRNgFJcnukz_v_5CcQGoEjjlRRMphgI",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1KaRNgFJcnukz_v_5CcQGoEjjlRRMphgI&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "DSC_0431~2.JPG",
+   "id": "1DZAJ7PcLFFnlAI29-9nWvGgOxKUMC2pi",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1DZAJ7PcLFFnlAI29-9nWvGgOxKUMC2pi&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "Picsart_26-05-12_17-09-40-588.jpg",
+   "id": "1pWWvp4NeeXrVxMExZF9yCQWdXFEEQePh",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1pWWvp4NeeXrVxMExZF9yCQWdXFEEQePh&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "Picsart_26-05-12_17-10-17-828.jpg",
+   "id": "1miTchXNZPsveGGgOZBl9J2Ah53UbYiSc",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1miTchXNZPsveGGgOZBl9J2Ah53UbYiSc&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "Picsart_26-05-12_17-11-10-071.jpg",
+   "id": "1cIiVsqeFBIYKt3k5giWl3z0ILuOwj6dm",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1cIiVsqeFBIYKt3k5giWl3z0ILuOwj6dm&w=1600&q=80&output=webp&we"
+  },
+  {
+   "file": "٢٠٢٦٠٥٢٠_١٧١٠٤٢.heic",
+   "id": "1dajehtrrpByW-CMcLVVVHvqsnofEiiy_",
+   "url": "https://images.weserv.nl/?url=lh3.googleusercontent.com/d/1dajehtrrpByW-CMcLVVVHvqsnofEiiy_&w=1600&q=80&output=webp&we"
+  }
+ ]
+}

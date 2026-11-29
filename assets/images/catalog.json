@@ -1,0 +1,596 @@
+{
+ "_meta": {
+  "source": "Google Drive — مجلد «وسائط مركز الشفاء»",
+  "generated": "2026-11-27",
+  "count": 58,
+  "conventions": {
+   "category": "مجلد الوجهة داخل assets/images/ — انسخ الصورة إلى مجلد فئتها بالاسم نفسه",
+   "consent": "«عام» = آمنة للنشر | «يحتاج إذن» = لا تُنشر إلا بإذن الأهالي (وجوه أطفال/طالبات/أمهات)",
+   "faces": "true = فيها وجوه ظاهرة",
+   "note": "ملاحظات تقنية: لقطات الواتساب تحتاج قصّ واجهة الهاتف والأشرطة السوداء؛ بعض الصور عليها أسماء/شهادات تُطمَس؛ اضغط الصور للويب"
+  },
+  "summary": {
+   "musaadat (كسوة العيد)": 13,
+   "ihtifalat (الاحتفالات السنوية)": 45,
+   "آمنة للنشر (عام)": 1,
+   "تحتاج إذن": 57
+  }
+ },
+ "images": [
+  {
+   "file": "IMG-20260511-WA0037.jpg",
+   "drive_id": "1IcPBuWiMD1TsD9rLETbc3wrEM0zWqxan",
+   "category": "musaadat",
+   "desc": "توزيع كسوة العيد لطالبات في الجامع؛ صفّان يحملن حقائب بيضاء عليها شعار «مشروع توزيع كسوة». وجوه بين نقاب وظاهر.",
+   "use": "قسم الكسوة/المساعدات — مجموعة الإناث",
+   "faces": true,
+   "consent": "يحتاج إذن"
+  },
+  {
+   "file": "IMG-20260511-WA0036.jpg",
+   "drive_id": "1D4L6liW-WK-5_NQTdX509mmUnEr1sf7W",
+   "category": "musaadat",
+   "desc": "صفّ من الأطفال الذكور يرفعون حقائب كسوة صفراء بشعار المركز، حفاةً على سجاد الجامع الأحمر. تكوين منظّم وواضح.",
+   "use": "صورة رئيسية لمشروع الكسوة",
+   "faces": true,
+   "consent": "يحتاج إذن"
+  },
+  {
+   "file": "VID_20260515_031205_630(3).jpg",
+   "drive_id": "1CEkxpd-6UDTk7m8z6-N0sSIwv1LRVqcp",
+   "category": "musaadat",
+   "desc": "إطار فيديو: أطفال جالسون على سجاد أحمر في الفعالية، علامة مائية لشعار المركز و«جبل حبشي – تعز».",
+   "use": "أجواء الفعالية (خلفية ثانوية)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو، دقة أقل"
+  },
+  {
+   "file": "VID_20260515_031205_630(1).jpg",
+   "drive_id": "1ANVfalXcVk1jmMd5GX4kZsnsqFVuNr6P",
+   "category": "musaadat",
+   "desc": "إطار فيديو: طفلان مبتسمان يفتحان أكياس الكسوة الورقية، لحظة فرح عفوية.",
+   "use": "لحظة فرح (ثانوية)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو"
+  },
+  {
+   "file": "VID_20260515_031205_630(2).jpg",
+   "drive_id": "1429p7g_MnoKrL5jr2pyeIv_vJv2aW0L2",
+   "category": "musaadat",
+   "desc": "إطار فيديو: مجموعة أطفال فرحين بأكياس الكسوة، تعبيرات بهجة.",
+   "use": "أجواء الفرح (ثانوية)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو"
+  },
+  {
+   "file": "VID_20260515_031205_630.jpg",
+   "drive_id": "1QdRFeIFNuim_gu5gvLACNslbrCxbePtm",
+   "category": "musaadat",
+   "desc": "إطار فيديو: أطفال يتبادلون أكياس الكسوة ويضحكون في الجامع.",
+   "use": "أجواء (ثانوية)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو"
+  },
+  {
+   "file": "1000155744.jpg",
+   "drive_id": "1Q1T-xbkwzLj4LbhK_gwWLkvGf-kOHES-",
+   "category": "musaadat",
+   "desc": "مشهد واسع عالي الدقة لقاعة الجامع ممتلئة: أطفال في المقدمة ونساء/فتيات خلفهم يرفعون أكياس الكسوة، أعمدة بيضاء وسجاد أحمر.",
+   "use": "صورة رئيسية واسعة لمشروع الكسوة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "دقة عالية جدًا (5620×3907) — تحتاج ضغطًا قويًا"
+  },
+  {
+   "file": "DSC_0437~2.JPG",
+   "drive_id": "1KaRNgFJcnukz_v_5CcQGoEjjlRRMphgI",
+   "category": "musaadat",
+   "desc": "مشهد جماعي واسع عالي الدقة: عشرات الأطفال الذكور في صفوف منظّمة يحملون حقائب الكسوة الصفراء داخل الجامع.",
+   "use": "صورة رئيسية لمشروع الكسوة (ذكور)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "دقة عالية جدًا (6016×4000) — ضغط قوي"
+  },
+  {
+   "file": "DSC_0431~2.JPG",
+   "drive_id": "1DZAJ7PcLFFnlAI29-9nWvGgOxKUMC2pi",
+   "category": "musaadat",
+   "desc": "لقطة جماعية واسعة أخرى لصفوف الأطفال بحقائب الكسوة؛ بديل قريب لـ DSC_0437.",
+   "use": "بديل للصورة الرئيسية",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "دقة عالية جدًا"
+  },
+  {
+   "file": "Picsart_26-05-12_17-09-40-588.jpg",
+   "drive_id": "1pWWvp4NeeXrVxMExZF9yCQWdXFEEQePh",
+   "category": "musaadat",
+   "desc": "مشهد جماعي للأطفال بحقائب الكسوة، تحمل الصورة شعار المركز المطبوع وعبارة «جبل حبشي – تعز» — جاهزة بصريًّا.",
+   "use": "بطاقة مشروع الكسوة (عليها الهوية)",
+   "faces": true,
+   "consent": "يحتاج إذن"
+  },
+  {
+   "file": "Picsart_26-05-12_17-10-17-828.jpg",
+   "drive_id": "1miTchXNZPsveGGgOZBl9J2Ah53UbYiSc",
+   "category": "musaadat",
+   "desc": "لقطة علوية لمجموعة أطفال واقفين يبتسمون في الجامع، عليها شعار المركز.",
+   "use": "أجواء الكسوة (عليها الهوية)",
+   "faces": true,
+   "consent": "يحتاج إذن"
+  },
+  {
+   "file": "Picsart_26-05-12_17-11-10-071.jpg",
+   "drive_id": "1cIiVsqeFBIYKt3k5giWl3z0ILuOwj6dm",
+   "category": "musaadat",
+   "desc": "أطفال يرفعون حقائب الكسوة عاليًا بحماس وبهجة، لقطة معبّرة عن الفرح، عليها شعار المركز.",
+   "use": "صورة فرح معبّرة للكسوة",
+   "faces": true,
+   "consent": "يحتاج إذن"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٥٣٨_WhatsApp.jpg",
+   "drive_id": "1m3SNG8tNf0PG3lnTOycLEwzf6HtmVBPf",
+   "category": "ihtifalat",
+   "desc": "موكب تخرّج في طريق القرية الجبلي: شاب بثوب أبيض ووشاح تخرّج يتقدّم، تتبعه صفوف من الخرّيجات بعباءات سوداء وأوشحة بيضاء بورود حمراء وقبّعات تخرّج حمراء.",
+   "use": "صورة موكب التخرّج / افتتاح قسم الاحتفال",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة شاشة واتساب (واجهة هاتف + أشرطة سوداء) — تحتاج قصًّا"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٥٣٤_WhatsApp.jpg",
+   "drive_id": "1z1zTx5TA6iDdVrHY8008hnwFb-7x6qHH",
+   "category": "ihtifalat",
+   "desc": "الموكب نفسه من زاوية أوسع تُبرز الجبل الأخضر والطريق الحجري الوعر؛ تجمع بين المكان والمناسبة.",
+   "use": "مشهد المكان + الموكب",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب + علامة مائية لمصوّر — تحتاج قصًّا"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٥٢٣_WhatsApp.jpg",
+   "drive_id": "1GOQmGmNG_A5udGqzYoKFqAJeiuBs-Jxt",
+   "category": "ihtifalat",
+   "desc": "منصة حفل التخرّج تحت خيمة مزيّنة (أبيض وعنابي): خرّيجات بقبّعات حمراء وأوشحة مزهّرة في صفوف، شاب بثوب أبيض في المقدمة، متحدّثة عند المنصة.",
+   "use": "صورة رئيسية لمنصة الحفل السنوي",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — تحتاج قصًّا"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٤٤٨_WhatsApp.jpg",
+   "drive_id": "1lwMWPmABFRqnMxml8TtXYVJ0F4BFvJpL",
+   "category": "ihtifalat",
+   "desc": "الصفّ الأمامي للمكرَّمين بقبّعات التخرّج الحمراء والأوشحة، بينهم ضيف بالبدلة ومصوّر شاب، وجمهور خلفهم.",
+   "use": "لقطة المكرَّمين والضيوف",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — تحتاج قصًّا"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٤٥١_WhatsApp.jpg",
+   "drive_id": "1cUrxCVf3xQ5e_fIt7iKv4A2n2b5qLBvQ",
+   "category": "ihtifalat",
+   "desc": "من جمهور الرجال (وجهاء القرية) يتابعون الحفل، أحدهم بجنبية؛ تُظهر حضور المجتمع.",
+   "use": "حضور المجتمع المحلي",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — تحتاج قصًّا"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٣٥٤_WhatsApp.jpg",
+   "drive_id": "1VBxIWCyuhItJnKxzeWekJGPfkgYsqf4H",
+   "category": "ihtifalat",
+   "desc": "صفّ أمامي من الخرّيجات الصغيرات بقبّعات حمراء وحجاب أبيض وأوشحة بورود حمراء، وخلفهن حشد كبير من النساء. مشهد تخرّج بارز.",
+   "use": "صورة بارزة للخرّيجات",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — تحتاج قصًّا"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٤١٥_WhatsApp.jpg",
+   "drive_id": "1ib9wDZPRe1PJ2_PTf-o779zPbGCiw1qJ",
+   "category": "ihtifalat",
+   "desc": "جمهور من الرجال الضيوف جالسون يتابعون الحفل وخلفهم حشد.",
+   "use": "حضور وضيوف",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب (فيها نص حالة أعلى) — تحتاج قصًّا"
+  },
+  {
+   "file": "٢٠٢٦٠٥٢٠_١٧١٠٤٢.heic",
+   "drive_id": "1dajehtrrpByW-CMcLVVVHvqsnofEiiy_",
+   "category": "musaadat",
+   "desc": "لقطة قريبة لحقيبة الكسوة الرمادية بشعار المركز وعبارة «مشروع توزيع كسوة — مركز الشفاء لتحفيظ القرآن الكريم»، بيد أحدهم. صورة تفصيلية ممتازة للهوية دون وجوه.",
+   "use": "لقطة تفصيلية للكسوة وشعار المركز (آمنة للنشر)",
+   "faces": false,
+   "consent": "عام",
+   "note": "صيغة HEIC — تُحوَّل إلى JPG قبل الاستخدام"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٤٢٩_WhatsApp.jpg",
+   "drive_id": "1Rz69cIUjzGWif6q17cEPgrP1tEXOuFi3",
+   "category": "ihtifalat",
+   "desc": "بورتريه قريب لخرّيج شاب بثوب أبيض وعمامة مزخرفة يحمل قبّعة التخرّج، وخرّيجة في الخلفية.",
+   "use": "بورتريه خرّيج",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — تحتاج قصًّا"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٤٣٤_WhatsApp.jpg",
+   "drive_id": "1l6QjjfnwueQwFLftQ5WiODqoocLXDcYa",
+   "category": "ihtifalat",
+   "desc": "بورتريه قريب لخرّيجة بحجاب أبيض وقبّعة تخرّج حمراء ووشاح ورد، الوجه واضح ومركزي.",
+   "use": "بورتريه خرّيجة (حسّاس — يفضَّل عدم الإبراز بلا إذن)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — تحتاج قصًّا"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٥٣٠_WhatsApp.jpg",
+   "drive_id": "16GYlTUAcabr2CC93UHdu7Irm2O7kxzLc",
+   "category": "ihtifalat",
+   "desc": "موكب الخرّيجات بعباءات سوداء وقبّعات حمراء وأوشحة ورد ينزلن طريق القرية الترابي بين الخضرة.",
+   "use": "موكب التخرّج + إبراز المكان الريفي",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب + علامة مصوّر — تحتاج قصًّا"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٥١٢_WhatsApp.jpg",
+   "drive_id": "1K59VyucfPwHt1cGEND7hJSjmkzo4mDcu",
+   "category": "ihtifalat",
+   "desc": "صفّ من الرجال/الضيوف يتابعون الحفل وخلفهم حشد كبير وقسم النساء.",
+   "use": "حضور وضيوف",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — قص"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_١٢٥١٤٠_WhatsApp.jpg",
+   "drive_id": "1GyeZCDFBFlbAwy9kmvJJVFG_Q4UuNPZ_",
+   "category": "ihtifalat",
+   "desc": "لقطة علوية واسعة للساحة: صفوف الخرّيجات بالقبّعات الحمراء بين الطاولات وجمهور ضخم (رجال ونساء)؛ تُبرز حجم الحدث والمكان.",
+   "use": "لقطة واسعة لحجم الحفل",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — قص"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_١٢٥١٣٣_WhatsApp.jpg",
+   "drive_id": "1d2zFnxFdv_7boC24xHVPE1xFEAEgNDy_",
+   "category": "ihtifalat",
+   "desc": "خرّيجتان بالنقاب والقبّعات الحمراء تحملان شهادتَي «شكر وتقدير» عليهما شعار المركز.",
+   "use": "لحظة تكريم/شهادة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — الشهادات تحمل أسماء، يُراعى طمسها"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_١٢٤٩٢٠_WhatsApp.jpg",
+   "drive_id": "161QV343ysjaKtj9R2DMzhOkJDZ6Wua_F",
+   "category": "ihtifalat",
+   "desc": "صفّ من الخرّيجات بالقبّعات الحمراء والحجاب الأبيض يحملن شهاداتهن وحقائب هدايا بشعار المركز أمام المنصة.",
+   "use": "تكريم جماعي للخرّيجات",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — قص"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_١٢٥٠٢٣_WhatsApp.jpg",
+   "drive_id": "1HTWsiEIAYt2hVm2p2qJ7jadK0W2UpzSR",
+   "category": "ihtifalat",
+   "desc": "لحظة تسليم شهادة لخرّيجة على المنصة من الضيوف، وطاولة عليها حقائب هدايا بشعار المركز ولافتة المركز خلفهم.",
+   "use": "لحظة تسليم الشهادات الرسمية",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — قص"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_١٢٤٩٢٤_WhatsApp.jpg",
+   "drive_id": "1cdVlG0x_Bo7EMia775bd2R0gyrfkW-uL",
+   "category": "ihtifalat",
+   "desc": "أربع خرّيجات بالقبّعات الحمراء يحملن شهاداتهن وحقائب الهدايا، وجوه واضحة.",
+   "use": "الخرّيجات المكرَّمات",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — قص"
+  },
+  {
+   "file": "FB_IMG_1779672131170.jpg",
+   "drive_id": "14yjlteWkEp30OvOBGuS6fEHZ1XajVmC_",
+   "category": "ihtifalat",
+   "desc": "موكب الخرّيجات بالقبّعات الحمراء على طريق القرية الحجري وشاب بثوب أبيض يتقدّمهن. نسخة نظيفة عالية الجودة.",
+   "use": "الصورة الرئيسية لموكب التخرّج (مفضّلة)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية + علامة مصوّر «علي القندعي» — أفضل من نسخ الواتساب"
+  },
+  {
+   "file": "FB_IMG_1779672134417.jpg",
+   "drive_id": "1yn9-xEH8zODrjJP9vJOeq0O-rl4U9wgA",
+   "category": "ihtifalat",
+   "desc": "لقطة علوية للموكب على منعطف الطريق الترابي بين الجبال الخضراء وبيوت القرية.",
+   "use": "مشهد المكان + الموكب (نظيف)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية + علامة مصوّر"
+  },
+  {
+   "file": "FB_IMG_1779672129301.jpg",
+   "drive_id": "1eZLT5bBpRCFRVhnHZzKiJD8UcUwOOPVQ",
+   "category": "ihtifalat",
+   "desc": "الشاب بثوب أبيض يتقدّم والموكب خلفه، مع بيت ريفي وسيارة على المنحدر.",
+   "use": "موكب + إبراز المكان (نظيف)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية"
+  },
+  {
+   "file": "FB_IMG_1779672024077.jpg",
+   "drive_id": "1TKyz0Q9xeSHPGGqNax4Xb67u91QTJ3Jp",
+   "category": "ihtifalat",
+   "desc": "مشهد التكريم تحت الخيمة: صفوف الخرّيجات بالقبّعات الحمراء يحملن شهاداتهن وحقائب الهدايا، ولافتة المركز (بني جعفر – جبل حبشي)، بتاريخ 23/05/2026.",
+   "use": "صورة رئيسية للتكريم (نظيفة)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية"
+  },
+  {
+   "file": "FB_IMG_1779672119491.jpg",
+   "drive_id": "1DM9mE8TjMOYIn7IKah4ATIlKbwySFXht",
+   "category": "ihtifalat",
+   "desc": "مطابقة لصورة موكب التخرّج FB_IMG_1779672131170.",
+   "use": "نسخة مكرّرة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "مكرّرة — الأصل FB_IMG_1779672131170"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_١٢٤٩٣٥_WhatsApp.jpg",
+   "drive_id": "1bkd5xjfBDjYwMBOROz3-MmjY1VK01Ard",
+   "category": "ihtifalat",
+   "desc": "لحظة تكريم خرّيجة تتسلّم شهادتها على المنصة بجانب الضيوف، وطاولة هدايا بشعار المركز.",
+   "use": "لحظة تكريم فردية",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب — قص"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_١٢٤٩٥٢_WhatsApp.jpg",
+   "drive_id": "12gbcoAEVMmXMF5hd8d8521V1KkLIl23Z",
+   "category": "ihtifalat",
+   "desc": "مشهد تسليم شهادة لخرّيجة على المنصة (قريب من نسخة 125023).",
+   "use": "تسليم شهادة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "لقطة واتساب + نص حالة — قص"
+  },
+  {
+   "file": "FB_IMG_1779671995388.jpg",
+   "drive_id": "1o_XzKgzQZ9c5yWCYgwsPtueLrgC-0x-i",
+   "category": "ihtifalat",
+   "desc": "لقطة واسعة نظيفة لجمهور الحفل: وجهاء ورجال في المقدمة وحشد نساء خلفهم ومبنى المدرسة، بتاريخ 23/05/2026.",
+   "use": "حجم الحضور المجتمعي (نظيفة)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية"
+  },
+  {
+   "file": "FB_IMG_1779671729379.jpg",
+   "drive_id": "1_Zh76hqrEyI7iHLa-JdWHjRqI9cI15H5",
+   "category": "ihtifalat",
+   "desc": "صفوف الخرّيجات الجالسات بالقبّعات الحمراء وأوشحة الورد، وخلفهن حشد النساء بالسواد.",
+   "use": "صورة بارزة للخرّيجات (نظيفة)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية + علامة مصوّر"
+  },
+  {
+   "file": "FB_IMG_1779671729333.jpg",
+   "drive_id": "1L_s_A6-47svArvEY-Dt1pYSqchJ6g-rJ",
+   "category": "ihtifalat",
+   "desc": "منصة الحفل تحت الخيمة: متحدّثة عند المنبر وصفوف الخرّيجات بالقبّعات الحمراء وأوشحة الورد، ولافتة المركز.",
+   "use": "صورة رئيسية للمنصة (نظيفة، أفضل من نسخة الواتساب)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية"
+  },
+  {
+   "file": "FB_IMG_1779671728749.jpg",
+   "drive_id": "1dtpCikptVM34SH6hkLPtWMom4OAZ_sEg",
+   "category": "ihtifalat",
+   "desc": "لقطة واسعة مهيبة لصفوف الخرّيجات بالقبّعات الحمراء تملأ الساحة وخلفهن جمهور النساء.",
+   "use": "مشهد حجم دفعة التخرّج (نظيفة)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية"
+  },
+  {
+   "file": "FB_IMG_1779671691032.jpg",
+   "drive_id": "1Ta_7gBzBQsFdzJnSF9rzmu1Vvbz5FVek",
+   "category": "ihtifalat",
+   "desc": "لقطة علوية واسعة لكامل ساحة الحفل: الجمهور (رجال ونساء) وصفوف الخرّيجات بالقبّعات الحمراء ومصوّرون.",
+   "use": "لقطة شاملة لحجم الحفل (نظيفة)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية + علامة مصوّر"
+  },
+  {
+   "file": "IMG-20260524-WA0137.jpg",
+   "drive_id": "1y_Hgo1u57l9W4CT93Ii5e-eItdcAm-Ct",
+   "category": "ihtifalat",
+   "desc": "موكب الخرّيجات على طريق القرية الحجري بين خضرة كثيفة وبيوت ريفية؛ لقطة جميلة للمكان والموكب.",
+   "use": "موكب + إبراز المكان (ليست لقطة شاشة)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "علامة مصوّر"
+  },
+  {
+   "file": "00031_١.jpg",
+   "drive_id": "1s5qViYRI4Tf_B3pFSf_tCRC_nBL8gUzc",
+   "category": "ihtifalat",
+   "desc": "خرّيجة بالنقاب تلقي كلمة على الميكروفون وبجانبها خرّيجة صغيرة، خلفية لافتة المركز.",
+   "use": "مشهد «كلمة خرّيجة» في الحفل",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو عالي الدقة"
+  },
+  {
+   "file": "00030.jpg",
+   "drive_id": "1BJPMvmQoBJ3ixtICemeQm8RQTuoE9UUs",
+   "category": "ihtifalat",
+   "desc": "منصة الحفل: متحدّثتان عند المنبر وصفوف الخرّيجات بأوشحة الورد وشاب بثوب أبيض.",
+   "use": "مشهد منصة نظيف",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو + الأوشحة تحمل أسماء — يُراعى"
+  },
+  {
+   "file": "00024.jpg",
+   "drive_id": "1hn0Rfjb7L0tXja0ZKWLsgXyanVctxZEE",
+   "category": "ihtifalat",
+   "desc": "موكب الخرّيجات على طريق ترابي بجانب سيارات دفع رباعي قديمة ومصوّر؛ يوثّق المكان والموكب.",
+   "use": "موكب + مكان القرية",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو"
+  },
+  {
+   "file": "00024(1).jpg",
+   "drive_id": "1XahfXAPSWp5TnmhQ53X_2C0v-x6VKwfX",
+   "category": "ihtifalat",
+   "desc": "لقطة أخرى لموكب الخرّيجات بزاوية مختلفة (قريبة من 00024).",
+   "use": "بديل للموكب",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو — قريبة من 00024"
+  },
+  {
+   "file": "00052_٢.jpg",
+   "drive_id": "1zMhaivcKGxeBzCTkfPtbiEkXanYDq_GS",
+   "category": "ihtifalat",
+   "desc": "لقطة قريبة لخرّيجة (نقاب) تلقي كلمة/تلاوة على ميكروفونين، بالونات وخلفية لافتة المركز.",
+   "use": "«كلمة/تلاوة خرّيجة» (قريبة)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو عالي الدقة"
+  },
+  {
+   "file": "00052_١.jpg",
+   "drive_id": "1dWVcy3_4MidXjgrFXbhQTbSUPMmcPfcP",
+   "category": "ihtifalat",
+   "desc": "ثلاث خرّيجات جالسات والوسطى تلقي كلمة؛ اللافتة تُعلن حفل تكريم الحافظين والحافظات (الدفعة الرابعة، العدد 23).",
+   "use": "مشهد كلمة الخرّيجات مع لافتة الحفل",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو + اللافتة تحمل معلومات الحفل"
+  },
+  {
+   "file": "00052_١(1).jpg",
+   "drive_id": "1hwzwaOJJlU_xV6CMJrb02UHxiHzpKpPn",
+   "category": "ihtifalat",
+   "desc": "مطابقة لـ 00052_١.",
+   "use": "نسخة مكرّرة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "مكرّرة — الأصل 00052_١"
+  },
+  {
+   "file": "00053(1).jpg",
+   "drive_id": "1TfSCqBJuv22YYGD2IZWiFsEl2R91B1CV",
+   "category": "ihtifalat",
+   "desc": "مشهد منصة واسع: مقدّم الحفل عند المنبر وخرّيجة تلقي كلمة والبقية جلوس.",
+   "use": "مشهد منصة/فقرة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو"
+  },
+  {
+   "file": "IMG-20260621-WA0006.jpg",
+   "drive_id": "1Fkr27RCDeC0oDzxxdvWGj908UjT_T7Za",
+   "category": "ihtifalat",
+   "desc": "ثلاث خرّيجات يلقين كلمة، وقد كُتبت أسماؤهن على قبّعاتهن.",
+   "use": "مشهد كلمة الخرّيجات",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "أسماء الخرّيجات مكتوبة على الصورة — بيانات شخصية، يُراعى الطمس أو عدم الاستخدام"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_٠١٠٥٢٣_WhatsApp(1).jpg",
+   "drive_id": "1XoQx-the23tDHmGvOArmkS0Ezl_1rjts",
+   "category": "ihtifalat",
+   "desc": "نسخة نظيفة لمشهد المنصة: متحدّثة عند المنبر وصفوف الخرّيجات وشاب بثوب أبيض وجمهور.",
+   "use": "صورة منصة نظيفة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة جيدة (رغم اسم «Screenshot»، لا واجهة هاتف)"
+  },
+  {
+   "file": "00043_١.jpg",
+   "drive_id": "10CPuNbW7aN_l1awt7ADkJxQEbIxHQFN8",
+   "category": "ihtifalat",
+   "desc": "لقطة واسعة لجمهور الرجال والوجهاء جالسين، وخلفهم حشد كبير ومبنى المدرسة وصندوق جهة داعمة.",
+   "use": "حضور المجتمع والوجهاء",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو عالي الدقة"
+  },
+  {
+   "file": "٢٠٢٦٠٦٢٢_٠٥١٣١٣.jpg",
+   "drive_id": "15EAOOGVcPv2NcAP6eyj5p8LyI7d2LvNR",
+   "category": "ihtifalat",
+   "desc": "صورة مجمّعة (كولاج) من ثلاث لقطات للحفل: جمهور، منصة، وساحة واسعة.",
+   "use": "مجمّع — يُفضّل استخدام الأصول المفردة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "كولاج 3840×2160"
+  },
+  {
+   "file": "Screenshot_٢٠٢٦٠٥٢٤_١٢٤٩٢٧_WhatsApp(1).jpg",
+   "drive_id": "176g4CM-32KJaeHT2KvA7fqrw2vvFtTjh",
+   "category": "ihtifalat",
+   "desc": "لقطة علوية واسعة للساحة والجمهور والمنصة في العمق.",
+   "use": "لقطة واسعة للساحة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "فيها تشويه منظور بصري"
+  },
+  {
+   "file": "00044_١.jpg",
+   "drive_id": "1zJRBvn74sCXs8hBYuRfPwLzbP9H3gIIC",
+   "category": "ihtifalat",
+   "desc": "صفوف الخرّيجات الجالسات بالقبّعات الحمراء وأوشحة الورد، وأمامهن ضيوف ومندوب جهة إغاثية، وخلفهن حشد النساء والأطفال.",
+   "use": "الخرّيجات + الضيوف + الحضور",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "إطار فيديو عالي الدقة"
+  },
+  {
+   "file": "٢٠٢٦٠٦٢٢_٠٥٠٥٥٥.jpg",
+   "drive_id": "1wQXdL3Ln4NQQIWXaq--ZterR0OZ4M8Kw",
+   "category": "ihtifalat",
+   "desc": "صورة مجمّعة (كولاج) من لقطتين: جمهور الرجال، والخرّيجات مع ضيف.",
+   "use": "مجمّع — يُفضّل الأصول المفردة",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "كولاج 3840×2160"
+  },
+  {
+   "file": "FB_IMG_1779671999817(1).jpg",
+   "drive_id": "1bKWgt-AH_aIztqA20e0R1PuA9AVRXjOf",
+   "category": "ihtifalat",
+   "desc": "لقطة واسعة نظيفة لجمهور الحفل الكبير: رجال في المقدمة ونساء بالسواد خلفهم وأطفال ومصوّرون ومبنى المدرسة.",
+   "use": "حجم الحضور المجتمعي (نظيفة)",
+   "faces": true,
+   "consent": "يحتاج إذن",
+   "note": "جودة عالية"
+  }
+ ]
+}
