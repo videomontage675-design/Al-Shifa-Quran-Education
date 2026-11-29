@@ -163,6 +163,7 @@ a:hover { color: var(--ink); }
 /* ---- الصوت والفيديو (يُحمَّل عند النقر) ---- */
 .audio { margin: var(--s-4) 0 0; max-inline-size: var(--measure); }
 .audio figcaption { font-weight: 600; margin-block-end: var(--s-1); }
+.audio figcaption span { font-weight: 400; font-size: 0.9375rem; color: var(--logo-brown); }
 .audio audio { inline-size: 100%; }
 
 .video { position: relative; display: block; margin-block-start: var(--s-4); max-inline-size: var(--measure); color: var(--paper); text-decoration: none; }

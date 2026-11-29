@@ -169,7 +169,10 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
     <div class="sec__body">
       <h2 id="h-voice">${esc(v.heading)}</h2>
       ${v.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
-      ${v.audio ? `<figure class="audio"><figcaption>${esc(v.audioLabel)}</figcaption><audio controls preload="none" src="${esc(v.audio)}"></audio></figure>` : ''}
+      ${v.audio ? `<figure class="audio">
+        <figcaption>${esc(v.audioLabel)}${v.audioMeta ? ` <span>(${esc(v.audioMeta)})</span>` : ''}</figcaption>
+        <audio controls preload="none"><source src="${esc(v.audio)}" type="audio/mp4"><a href="${esc(v.audio)}">${esc(v.audioLabel)}</a></audio>
+      </figure>` : ''}
       <a class="video" href="https://www.youtube.com/watch?v=${esc(v.videoId)}" data-video="${esc(v.videoId)}">
         <img src="${esc(ytThumb)}" width="480" height="360" alt="" loading="lazy" decoding="async">
         <span class="video__label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>${esc(v.videoLabel)}</span>
