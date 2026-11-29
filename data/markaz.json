@@ -1,0 +1,61 @@
+{
+  "name": "مركز الشفاء لتعليم القرآن الكريم وعلومه",
+  "shortName": "مركز الشفاء",
+  "tagline": "وقل رب زدني علمًا",
+  "location": {
+    "governorate": "تعز",
+    "district": "جبل حبشي",
+    "uzla": "بني جعفر",
+    "display": "جبل حبشي، تعز"
+  },
+  "startYear": 2018,
+  "founder": {
+    "name": "شفاء محمد حسان",
+    "honorific": "رحمها الله"
+  },
+  "trainingSupervisor": {
+    "name": "فخر الدين القحطاني",
+    "role": "مشرف التأهيل المعتمد من مؤسسة هائل سعيد أنعم"
+  },
+  "stats": {
+    "branches": 6,
+    "halaqat": 45,
+    "students": 820,
+    "teachers": 50,
+    "khatimunCumulative": 40
+  },
+  "links": {
+    "youtube": "https://youtube.com/channel/UC_4oT1OEXRwHF2gooTDH1cA",
+    "founderSpeech": "https://www.youtube.com/watch?v=2hXOR3rdus8"
+  },
+  "support": {
+    "inKind": [
+      "مواد تعليمية",
+      "ملابس",
+      "فرشات للجوامع"
+    ],
+    "kafalat": [
+      "كفالة راتب معلم",
+      "كفالة فرع",
+      "كفالة تكريم",
+      "كفالة أسرة",
+      "كفالة يتيم"
+    ],
+    "channels": {
+      "accounts": {
+        "provider": "الكريمي",
+        "currencies": [
+          "سعودي",
+          "يمني",
+          "دولار"
+        ],
+        "numbers": [],
+        "status": "pending"
+      },
+      "whatsapp": {
+        "number": "",
+        "status": "pending"
+      }
+    }
+  }
+}

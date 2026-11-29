@@ -7,7 +7,11 @@
     "teacher": "(اسم المعلّم/ة)",
     "surah": "(آخر ما قرأ)",
     "audio": "",
-    "consent": false,
-    "note": "مثال placeholder — يُستبدل ببيانات حقيقية بعد إذن الأهالي"
+    "consent": {
+      "name": false,
+      "audio": false
+    },
+    "note": "مثال placeholder — يُستبدل ببيانات حقيقية بعد إذن الأهالي",
+    "batch": 4
   }
 ]
