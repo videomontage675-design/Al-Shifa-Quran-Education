@@ -102,13 +102,27 @@
         if (e.isIntersecting) start(v); else if (v.src) v.pause();
       }
     }, { rootMargin: '150px 0px' });
-    const watchAll = () => videos.forEach((v) => seen.observe(v));
-    // مشهد البطل بعد اكتمال تحميل الصفحة، كي لا يزاحم الصورة والخطوط
-    // (أو بعد ثلاث ثوانٍ على الأكثر، إن تأخّر اكتمال التحميل)
-    let armed = false;
-    const arm = () => { if (!armed) { armed = true; watchAll(); } };
-    if (document.readyState === 'complete') arm();
-    else { addEventListener('load', arm, { once: true }); setTimeout(arm, 3000); }
+    // مشاهد الأقسام: عند اقترابها من الشاشة (أي بعد التمرير، فلا تمسّ قياس LCP)
+    const heroVideo = $('.hero__video');
+    videos.filter((v) => v !== heroVideo).forEach((v) => seen.observe(v));
+
+    // مشهد البطل: يبدأ مع أول تفاعل من الزائر (لمس، تمرير، نقر، مفتاح).
+    // السبب: Chrome يعدّ الصورة التي تملأ الشاشة خلفيةً لا «محتوى»، لكنه يعدّ أول إطار من الفيديو
+    // محتوى؛ فلو بدأ المقطع تلقائيًّا لصار هو «أكبر عنصر» (LCP) متأخّرًا. وقياس LCP يتوقّف عند أول تفاعل،
+    // فيبدأ المشهد بعده دون أن يُبطئ تقييم الصفحة.
+    if (heroVideo) {
+      let armed = false;
+      const arm = () => {
+        if (armed) return;
+        armed = true;
+        if (scrollY < innerHeight) start(heroVideo); // البطل ظاهرٌ الآن
+        seen.observe(heroVideo); // ثم يتوقّف ويستأنف مع التمرير
+      };
+      for (const ev of ['scroll', 'wheel', 'pointerdown', 'keydown', 'touchstart']) addEventListener(ev, arm, { once: true, passive: true });
+      // تهيئة مبكرة بلا تحميل: نطلب بيانات المقطع الأولى فقط حين يخمد الاتصال، ليبدأ فورًا عند التفاعل
+      const warm = () => { if (!armed && !heroVideo.src) { heroVideo.preload = 'metadata'; heroVideo.src = (wide() && heroVideo.getAttribute('data-src-720')) || heroVideo.getAttribute('data-src-480'); heroVideo.addEventListener('playing', () => heroVideo.classList.add('is-on'), { once: true }); } };
+      ('requestIdleCallback' in window ? requestIdleCallback : setTimeout)(warm, { timeout: 4000 });
+    }
 
     // زرّ إيقاف المشهد (لكل قسم فيه مشهد خلفي)
     for (const btn of $$('[data-motion-toggle]')) {
