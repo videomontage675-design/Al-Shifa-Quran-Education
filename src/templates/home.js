@@ -103,27 +103,71 @@ export function renderHome(data, { css, js, motifs, icons }) {
   const heroWideSet = srcset((w) => cropUrl(heroWide.id, w, heroWide.ratio, 60), [960, 1440, 1920]);
   const heroTallSet = srcset((w) => cropUrl(heroTall.id, w, heroTall.ratio, 60), [480, 800, 1080]);
 
-  const ogImage = cropUrl(site.ogImage, 1200, [1200, 630], 72).replace('&a=attention', '');
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'EducationalOrganization',
-    name: markaz.name,
-    alternateName: [markaz.shortName, `${markaz.shortName} جبل حبشي`],
-    url: site.url,
-    logo: `${site.url}assets/logo/logo-384.webp`,
-    image: ogImage,
-    description: home.description,
-    foundingDate: String(markaz.startYear),
-    founder: { '@type': 'Person', name: markaz.founder.name },
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: `${markaz.location.uzla}، ${markaz.location.district}`,
-      addressRegion: markaz.location.governorate,
-      addressCountry: 'YE',
-    },
-    areaServed: `${markaz.location.district}، ${markaz.location.governorate}`,
-    sameAs: [markaz.links.youtube],
+  // بطاقة المشاركة: JPEG ثابت 1200×630 على نطاق الموقع (واتساب لا يعرض WebP ولا روابط التحويل بثبات)
+  const ogImage = `${site.url}${site.ogImage}`;
+  const shareTitle = home.shareTitle || home.title;
+
+  // ---- البيانات المنظّمة: حقائق من data/ فقط، بلا تقييمات ولا مراجعات ----
+  const orgId = `${site.url}#org`;
+  const address = {
+    '@type': 'PostalAddress',
+    addressLocality: `${markaz.location.uzla}، ${markaz.location.district}`,
+    addressRegion: markaz.location.governorate,
+    addressCountry: 'YE',
   };
+  const graph = [
+    {
+      '@type': ['EducationalOrganization', 'NGO'],
+      '@id': orgId,
+      name: markaz.name,
+      alternateName: [markaz.shortName, `${markaz.shortName} جبل حبشي`, `${markaz.shortName} تعز`],
+      url: site.url,
+      logo: { '@type': 'ImageObject', url: `${site.url}assets/logo/logo-512.png`, width: 512, height: 512 },
+      image: ogImage,
+      description: home.description,
+      foundingDate: String(markaz.startYear),
+      founder: { '@type': 'Person', name: markaz.founder.name },
+      address,
+      areaServed: { '@type': 'Place', name: `${markaz.location.district}، ${markaz.location.governorate}`, address },
+      knowsAbout: anshita.map((a) => a.name),
+      sameAs: [markaz.links.youtube],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${site.url}#website`,
+      url: site.url,
+      name: markaz.shortName,
+      alternateName: markaz.name,
+      inLanguage: site.lang,
+      publisher: { '@id': orgId },
+    },
+    {
+      '@type': 'WebPage',
+      '@id': `${site.url}#webpage`,
+      url: site.url,
+      name: home.title,
+      description: home.description,
+      inLanguage: site.lang,
+      isPartOf: { '@id': `${site.url}#website` },
+      about: { '@id': orgId },
+      primaryImageOfPage: ogImage,
+    },
+    // الحفل السنوي: يُضاف حدثًا فقط إن كان تاريخه موثّقًا في hafalat.json
+    ...hafalat.filter((x) => x.date).map((x) => ({
+      '@type': 'Event',
+      name: `${x.title} — ${markaz.shortName}`,
+      description: `تكريم الدفعة ${x.batch === 4 ? 'الرابعة' : x.batch} من حفظة القرآن الكريم في ${markaz.shortName}: ${x.graduatesCount} حافظًا وحافظة.`,
+      startDate: x.date,
+      endDate: x.date,
+      eventStatus: 'https://schema.org/EventScheduled',
+      eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+      location: { '@type': 'Place', name: `${markaz.location.uzla}، ${markaz.location.district}، ${markaz.location.governorate}`, address },
+      image: ogImage,
+      organizer: { '@id': orgId },
+      isAccessibleForFree: true,
+    })),
+  ];
+  const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
 
   const v = home.voice;
   const sh = home.share;
@@ -144,17 +188,25 @@ ${site.url ? `<link rel="canonical" href="${esc(site.url)}">` : ''}
 <link rel="preload" as="image" media="(min-width: 701px)" imagesrcset="${heroWideSet}" imagesizes="100vw" fetchpriority="high">
 <link rel="preload" href="assets/fonts/messiri.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="ar_YE">
-<meta property="og:site_name" content="${esc(markaz.shortName)}">
-<meta property="og:title" content="${esc(home.title)}">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="${esc(markaz.name)}">
+<meta property="og:title" content="${esc(shareTitle)}">
 <meta property="og:description" content="${esc(home.description)}">
 ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
 <meta property="og:image" content="${esc(ogImage)}">
+<meta property="og:image:secure_url" content="${esc(ogImage)}">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(data.image(site.ogImage).alt)}">
+<meta property="og:image:alt" content="${esc(site.ogImageAlt)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(shareTitle)}">
+<meta name="twitter:description" content="${esc(home.description)}">
+<meta name="twitter:image" content="${esc(ogImage)}">
+<meta name="twitter:image:alt" content="${esc(site.ogImageAlt)}">
+<link rel="image_src" href="${esc(ogImage)}">
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
 <script>document.documentElement.classList.add('js')</script>
 <style>${css}</style>
@@ -194,7 +246,6 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
     <div class="hero__shade"></div>
     ${motionToggle()}
     <div class="hero__in">
-      <p class="hero__badge">${icon('map-pin')}${fill(h.badge)}</p>
       <p class="hero__ayah" lang="ar">﴿${t(h.ayah.text)}﴾<span>${t(h.ayah.ref)}</span></p>
       <h1 id="h-hero">${t(h.heading)}</h1>
       <p class="hero__lead">${fill(h.lead)}</p>

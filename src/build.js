@@ -65,10 +65,10 @@ writeFileSync(join(out, 'index.html'), renderHome(data, { css, js, motifs, icons
 // الأصول التي تحتاجها الصفحات فقط (لا الأصل الثقيل logo.png)
 cpSync(join(root, 'src/assets/fonts'), join(out, 'assets/fonts'), { recursive: true });
 mkdirSync(join(out, 'assets/logo'), { recursive: true });
-for (const f of ['logo-96.webp', 'logo-192.webp', 'logo-384.webp', 'favicon-32.png', 'apple-touch-icon.png']) {
+for (const f of ['logo-96.webp', 'logo-192.webp', 'logo-384.webp', 'logo-512.png', 'favicon-32.png', 'apple-touch-icon.png']) {
   cpSync(join(root, 'assets/logo', f), join(out, 'assets/logo', f));
 }
-for (const dir of ['assets/video']) {
+for (const dir of ['assets/video', 'assets/og']) {
   if (existsSync(join(root, dir))) cpSync(join(root, dir), join(out, dir), { recursive: true });
 }
 if (existsSync(join(root, 'assets/audio'))) {
