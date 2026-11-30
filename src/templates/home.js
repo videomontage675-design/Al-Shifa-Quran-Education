@@ -416,6 +416,7 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
             <audio controls preload="none" data-audio><source src="${esc(v.audio)}" type="audio/mp4"><a href="${esc(v.audio)}">${t(v.audioTitle)}</a></audio>
           </div>
         </div>
+        <p class="sound-help">${t(v.soundHelp)}</p>
         <a class="voice__yt" href="https://www.youtube.com/watch?v=${esc(v.videoId)}">${icon('youtube')}${t(v.videoLabel)}</a>
       </div>
       ${hadith(v.hadith, 'hadith--big')}
@@ -512,6 +513,7 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
 <dialog class="yt" data-yt-dialog aria-label="مشاهدة الفيديو">
   <button class="lightbox__close" type="button" data-yt-close aria-label="إغلاق">${icon('x')}</button>
   <div class="yt__frame" data-yt-frame></div>
+  <p class="sound-help sound-help--dlg">${t(home.voice.soundHelp)}</p>
 </dialog>
 
 <script>${js}</script>
