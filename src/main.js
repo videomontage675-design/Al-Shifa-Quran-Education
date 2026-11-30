@@ -82,7 +82,7 @@
     // على الاتصال الضعيف: «جارٍ التحميل…» حتى يبدأ الصوت فعلًا
     const meta = $('.player__meta', player);
     const metaText = meta.textContent;
-    const loading = (on) => { player.classList.toggle('is-loading', on); meta.textContent = on ? 'جارٍ تحميل الكلمة…' : metaText; };
+    const loading = (on) => { player.classList.toggle('is-loading', on); meta.textContent = on ? 'جارٍ تحميل الوصية…' : metaText; };
     audio.addEventListener('play', () => { if (audio.readyState < 3) loading(true); });
     audio.addEventListener('waiting', () => loading(true));
     audio.addEventListener('playing', () => loading(false));
