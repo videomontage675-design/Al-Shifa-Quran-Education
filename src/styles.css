@@ -475,12 +475,11 @@ figure, blockquote { margin: 0; }
 .founder {
   color: var(--gold-deep); font-weight: 700;
   background: linear-gradient(transparent 60%, rgba(201, 165, 90, .32) 60%);
-  padding-inline: 2px; border-radius: 2px;
+  padding-inline: 2px; border-radius: 2px; white-space: nowrap;
 }
 
 /* ---- البطل على الجوال: يظهر كاملًا في الشاشة الأولى ---- */
 @media (max-width: 700px) {
-  .hero { min-height: 100svh; }
   .hero__in { padding: 84px var(--pad) 64px; }
   .hero__ayah { font-size: clamp(1.2rem, 5.4vw, 1.5rem); line-height: 1.85; margin: 0 0 6px; }
   .hero__ayah span { font-size: .8125rem; }
@@ -498,3 +497,5 @@ figure, blockquote { margin: 0; }
   .hero h1 { font-size: 1.75rem; }
   .hero h1 + .hero__actions { margin-top: 18px; }
 }
+.player.is-loading .player__btn { animation: pulse 1s ease-in-out infinite; opacity: .85; }
+.player.is-loading .player__meta { color: var(--gold-2); }

@@ -85,5 +85,8 @@ if (url) {
   );
 }
 writeFileSync(join(out, '.nojekyll'), '');
+// صفحة 404 عربية (GitHub Pages يعرضها لأي رابط غير موجود)
+const base = url ? new URL(url).pathname : '/';
+writeFileSync(join(out, '404.html'), readFileSync(join(root, 'src/404.html'), 'utf8').replaceAll('{{BASE}}', base));
 
 console.log('تمّ البناء في dist/');

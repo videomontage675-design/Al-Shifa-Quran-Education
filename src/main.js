@@ -70,6 +70,14 @@
     btn.addEventListener('click', () => (audio.paused ? audio.play() : audio.pause()));
     audio.addEventListener('play', () => { player.classList.add('is-playing'); btn.setAttribute('aria-label', 'إيقاف مؤقت'); });
     audio.addEventListener('pause', () => { player.classList.remove('is-playing'); btn.setAttribute('aria-label', 'تشغيل'); });
+    // على الاتصال الضعيف: «جارٍ التحميل…» حتى يبدأ الصوت فعلًا
+    const meta = $('.player__meta', player);
+    const metaText = meta.textContent;
+    const loading = (on) => { player.classList.toggle('is-loading', on); meta.textContent = on ? 'جارٍ تحميل الكلمة…' : metaText; };
+    audio.addEventListener('play', () => { if (audio.readyState < 3) loading(true); });
+    audio.addEventListener('waiting', () => loading(true));
+    audio.addEventListener('playing', () => loading(false));
+    audio.addEventListener('pause', () => loading(false));
     audio.addEventListener('timeupdate', () => {
       if (!audio.duration) return;
       seek.value = (audio.currentTime / audio.duration) * 100;

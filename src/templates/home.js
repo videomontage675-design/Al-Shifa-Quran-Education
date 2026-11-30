@@ -87,8 +87,8 @@ export function renderHome(data, { css, js, motifs, icons }) {
       <span class="motion-toggle__pause">${icon('pause')}</span><span class="motion-toggle__play">${icon('play')}</span>
     </button>`;
   /** زرّ «شاهد بالصوت»: يفتح يوتيوب داخل الصفحة، وبلا سكربت يفتح الرابط مباشرة. */
-  const watch = (id, label, cls = '') =>
-    `<a class="watch ${cls}" href="https://www.youtube.com/watch?v=${esc(id)}" data-yt="${esc(id)}">${icon('play')}${t(label)}</a>`;
+  const watch = (id, label, cls = '', about = '') =>
+    `<a class="watch ${cls}" href="https://www.youtube.com/watch?v=${esc(id)}" data-yt="${esc(id)}"${about ? ` aria-label="${esc(label)}: ${esc(about)}"` : ''}>${icon('play')}${t(label)}</a>`;
 
   const head = ({ kicker, heading }, id, cls = '') =>
     `<header class="sec-head ${cls}"><p class="kicker">${star('kicker__star')}${fill(kicker)}</p><h2 id="${id}">${fill(heading)}</h2></header>`;
@@ -372,7 +372,6 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
       </div>
       <div class="hafl__foot">
         ${watch(home.hafl.watch.youtubeId, home.hafl.watch.label, 'watch--light')}
-        <p class="credit">${t(home.hafl.credit)}</p>
       </div>
     </div>
   </section>
@@ -391,7 +390,7 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
           <div class="feat__body">
             <h3>${t(x.title)}</h3>
             <p>${t(x.text)}</p>
-            ${watch(x.youtubeId, home.injazat.watchLabel)}
+            ${watch(x.youtubeId, home.injazat.watchLabel, '', x.title)}
           </div>
         </article>`).join('')}
       </div>
