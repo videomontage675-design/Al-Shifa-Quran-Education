@@ -67,7 +67,16 @@
     player.classList.add('is-custom');
     btn.hidden = false;
     seek.parentElement.hidden = false;
-    btn.addEventListener('click', () => (audio.paused ? audio.play() : audio.pause()));
+    // الملاحظة لا تظهر إلا لمن رفض متصفحُه التشغيل أو تعذّر عليه تحميل الملف؛ وتختفي حين يبدأ الصوت
+    const help = $('[data-sound-help]');
+    const fail = () => { loading(false); player.classList.remove('is-playing'); if (help) help.hidden = false; };
+    btn.addEventListener('click', () => {
+      if (!audio.paused) return audio.pause();
+      const p = audio.play();
+      if (p) p.catch((err) => { if (err.name !== 'AbortError') fail(); });
+    });
+    audio.addEventListener('error', fail, true);
+    audio.addEventListener('playing', () => { if (help) help.hidden = true; });
     audio.addEventListener('play', () => { player.classList.add('is-playing'); btn.setAttribute('aria-label', 'إيقاف مؤقت'); });
     audio.addEventListener('pause', () => { player.classList.remove('is-playing'); btn.setAttribute('aria-label', 'تشغيل'); });
     // على الاتصال الضعيف: «جارٍ التحميل…» حتى يبدأ الصوت فعلًا

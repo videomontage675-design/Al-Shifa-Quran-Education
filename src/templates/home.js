@@ -265,7 +265,7 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
       ${h.lead ? `<p class="hero__lead">${fill(h.lead)}</p>` : ''}
       <div class="hero__actions">
         <a class="btn btn--gold btn--lg" href="${esc(h.primary.href)}">${icon('volume-2')}${t(h.primary.label)}</a>
-        <a class="btn btn--ghost btn--lg" href="${esc(h.secondary.href)}">${t(h.secondary.label)}</a>
+        ${h.secondary ? `<a class="btn btn--ghost btn--lg" href="${esc(h.secondary.href)}">${t(h.secondary.label)}</a>` : ''}
       </div>
     </div>
     <a class="hero__down" href="#impact" aria-label="انزل إلى الأثر">${icon('arrow-down')}</a>
@@ -416,7 +416,7 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
             <audio controls preload="none" data-audio><source src="${esc(v.audio)}" type="audio/mp4"><a href="${esc(v.audio)}">${t(v.audioTitle)}</a></audio>
           </div>
         </div>
-        <p class="sound-help">${t(v.soundHelp)}</p>
+        <p class="sound-help" data-sound-help role="status" hidden>${t(v.soundHelp)}</p>
         <a class="voice__yt" href="https://www.youtube.com/watch?v=${esc(v.videoId)}">${icon('youtube')}${t(v.videoLabel)}</a>
       </div>
       ${hadith(v.hadith, 'hadith--big')}
@@ -512,9 +512,7 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
 
 <dialog class="yt" data-yt-dialog aria-label="مشاهدة الفيديو">
   <button class="lightbox__close" type="button" data-yt-close aria-label="إغلاق">${icon('x')}</button>
-  <div class="yt__frame" data-yt-frame></div>
-  <p class="sound-help sound-help--dlg">${t(home.voice.soundHelp)}</p>
-</dialog>
+  <div class="yt__frame" data-yt-frame></div></dialog>
 
 <script>${js}</script>
 </body>
