@@ -107,6 +107,12 @@ export function renderHome(data, { css, js, motifs, icons }) {
   const ogImage = `${site.url}${site.ogImage}`;
   const shareTitle = home.shareTitle || home.title;
 
+  // واتساب الإدارة: مصدر واحد في data/markaz.json
+  const sh0 = home.share;
+  const wa = markaz.support.channels.whatsapp;
+  const waOK = wa && wa.status === 'approved' && wa.number;
+  const waHref = waOK ? `https://wa.me/${wa.number.replace(/\D/g, '')}?text=${encodeURIComponent(sh0.whatsappMessage || '')}` : '';
+
   // ---- البيانات المنظّمة: حقائق من data/ فقط، بلا تقييمات ولا مراجعات ----
   const orgId = `${site.url}#org`;
   const address = {
@@ -131,6 +137,7 @@ export function renderHome(data, { css, js, motifs, icons }) {
       areaServed: { '@type': 'Place', name: `${markaz.location.district}، ${markaz.location.governorate}`, address },
       knowsAbout: anshita.map((a) => a.name),
       sameAs: [markaz.links.youtube],
+      ...(waOK ? { telephone: wa.number, contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', telephone: wa.number, availableLanguage: 'ar', url: `https://wa.me/${wa.number.replace(/\D/g, '')}` } } : {}),
     },
     {
       '@type': 'WebSite',
@@ -165,6 +172,7 @@ export function renderHome(data, { css, js, motifs, icons }) {
       image: ogImage,
       organizer: { '@id': orgId },
       isAccessibleForFree: true,
+      performer: { '@type': 'PerformingGroup', name: `خاتمو وخاتمات الدفعة ${x.batch === 4 ? 'الرابعة' : x.batch} — ${markaz.shortName}` },
     })),
   ];
   const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
@@ -446,6 +454,11 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
         <div class="inkind" data-reveal>
           <h3>${t(sh.inKindHeading)}</h3>
           <ul>${markaz.support.inKind.map((k, i) => `<li>${icon(sh.inKindIcons[i] || 'package')}${t(k)}</li>`).join('')}</ul>
+          ${waOK ? `<div class="wa">
+            <p class="wa__note">${t(sh.whatsappNote)}</p>
+            <a class="btn btn--wa" href="${esc(waHref)}" target="_blank" rel="noopener">${icon('message-circle')}${t(sh.whatsappCta)}</a>
+            <p class="wa__num" dir="ltr">${esc(wa.display || wa.number)}</p>
+          </div>` : ''}
           ${markaz.support.channels.accounts.status === 'pending' ? `<p class="pending">${icon('sparkles')}${t(sh.pendingChannels)}</p>` : ''}
         </div>
         <figure class="share__img" data-reveal>${cropImg(sh.image, '(min-width: 900px) 16rem, 60vw', { widths: [320, 480, 800] })}</figure>
@@ -462,8 +475,9 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
       <p class="site-foot__ayah">﴿${t(home.footer.ayah)}﴾</p>
     </div>
     <div>
-      <p class="site-foot__h">العنوان</p>
+      <p class="site-foot__h">العنوان والتواصل</p>
       <p>${icon('map-pin')}عزلة ${t(markaz.location.uzla)}، مديرية ${t(markaz.location.district)}، محافظة ${t(markaz.location.governorate)}</p>
+      ${waOK ? `<p><a href="${esc(waHref)}" target="_blank" rel="noopener">${icon('message-circle')}<span>${t(wa.label)}: <bdi dir="ltr">${esc(wa.display || wa.number)}</bdi></span></a></p>` : ''}
       <p><a href="${esc(markaz.links.youtube)}">${icon('youtube')}قناة المركز على يوتيوب</a></p>
     </div>
     <nav aria-label="روابط التذييل">

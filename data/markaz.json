@@ -53,8 +53,10 @@
         "status": "pending"
       },
       "whatsapp": {
-        "number": "",
-        "status": "pending"
+        "number": "+967770318930",
+        "display": "+967 770 318 930",
+        "label": "واتساب إدارة المركز",
+        "status": "approved"
       }
     }
   }
