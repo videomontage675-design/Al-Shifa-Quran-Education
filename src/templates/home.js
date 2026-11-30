@@ -11,10 +11,12 @@ const ar = (s) => String(s).replace(/[0-9]/g, (d) => AR_DIGITS[d]);
 const t = (s) => ar(esc(s));
 
 /** يستبدل {key} بقيمته من vars، ثم يحوّل الأرقام. */
-const makeFill = (vars) => (text) =>
+const makeFill = (vars, raw = {}) => (text, extra = {}) =>
   ar(esc(text).replace(/\{(\w+)\}/g, (_, k) => {
-    if (!(k in vars)) throw new Error(`متغيّر غير معرّف في النص: {${k}}`);
-    return esc(vars[k]);
+    if (k in raw) return raw[k]; // وسمٌ جاهز (مثل اسم المؤسِّسة المميَّز)
+    const all = { ...vars, ...extra };
+    if (!(k in all)) throw new Error(`متغيّر غير معرّف في النص: {${k}}`);
+    return esc(all[k]);
   }));
 
 // ---- الصور عبر weserv (انظر DESIGN.md) ----
@@ -41,7 +43,10 @@ export function renderHome(data, { css, js, motifs, icons }) {
     year: latest.year,
     batchCount: latest.graduatesCount,
   };
-  const fill = makeFill(vars);
+  const founderName = [markaz.founder.title, markaz.founder.name].filter(Boolean).join(' ');
+  const fill = makeFill(vars, { founder: `<strong class="founder">${esc(founderName)}</strong>` });
+  const ORDINALS = ['الأولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة', 'السابعة', 'الثامنة', 'التاسعة', 'العاشرة'];
+  const ordinal = (n) => ORDINALS[n - 1] || String(n);
   for (const g of [...home.halaqat.gallery, ...home.hafl.gallery]) if (g.trim) TRIM.add(g.id);
 
   const icon = (name, cls = '') => {
@@ -132,7 +137,7 @@ export function renderHome(data, { css, js, motifs, icons }) {
       image: ogImage,
       description: home.description,
       foundingDate: String(markaz.startYear),
-      founder: { '@type': 'Person', name: markaz.founder.name },
+      founder: { '@type': 'Person', name: markaz.founder.name, ...(markaz.founder.title ? { honorificPrefix: markaz.founder.title } : {}) },
       address,
       areaServed: { '@type': 'Place', name: `${markaz.location.district}، ${markaz.location.governorate}`, address },
       knowsAbout: anshita.map((a) => a.name),
@@ -287,11 +292,21 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
         ${head(home.story, 'h-story')}
         ${home.story.paragraphs.map((p) => `<p>${fill(p)}</p>`).join('')}
         <ol class="timeline">
-          ${home.story.timeline.map((x) => `<li>
+          ${[
+            home.story.timelineStart,
+            // دفعات الحفل السنوي من hafalat.json؛ كل دفعة جديدة تُضاف هنا وحدها
+            ...[...hafalat].sort((a, b) => a.year - b.year).map((x) => ({
+              year: String(x.year),
+              title: fill(home.story.timelineBatch.title, { ordinal: ordinal(x.batch) }),
+              text: fill(home.story.timelineBatch.text, { count: x.graduatesCount }),
+              ready: true,
+            })),
+            home.story.timelineNow,
+          ].map((x) => `<li>
             <span class="timeline__node">${star()}</span>
             <span class="timeline__year">${fill(x.year)}</span>
-            <strong>${fill(x.title)}</strong>
-            <span>${fill(x.text)}</span>
+            <strong>${x.ready ? x.title : fill(x.title)}</strong>
+            <span>${x.ready ? x.text : fill(x.text)}</span>
           </li>`).join('')}
         </ol>
         <p class="branches__label">${t(home.story.branchesLabel)}</p>
@@ -387,7 +402,7 @@ ${site.url ? `<meta property="og:url" content="${esc(site.url)}">` : ''}
     <div class="wrap voice__grid">
       <div data-reveal>
         ${head(v, 'h-voice')}
-        <p class="lead">${t(v.text)}</p>
+        <p class="lead">${fill(v.text)}</p>
         <div class="player" data-player>
           <button class="player__btn" type="button" data-play aria-label="تشغيل ${esc(v.audioTitle)}" hidden>
             <span class="player__play">${icon('play')}</span><span class="player__pause">${icon('pause')}</span>
