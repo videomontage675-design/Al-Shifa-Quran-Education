@@ -194,6 +194,7 @@ export function renderHome(data, { css, js, motifs, icons }) {
 <meta name="description" content="${esc(home.description)}">
 ${site.url ? `<link rel="canonical" href="${esc(site.url)}">` : ''}
 <meta name="theme-color" content="#1C140D">
+<link rel="icon" href="assets/logo/logo-512.png" sizes="512x512" type="image/png">
 <link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <link rel="preconnect" href="https://images.weserv.nl" crossorigin>
